@@ -16,17 +16,24 @@ export type Project = {
   theme: 'solar' | 'space' | 'campus';
 };
 
+
 export const profile = {
   name: 'Manish Kumar',
   role: 'Full-Stack Developer',
+
   intro:
     'I build thoughtful digital products that connect real-world needs with reliable, human-centered technology.',
+
   photo: '/images/manish-kumar.jpg',
   resume: '/resume/manish-kumar-resume.pdf',
-  email: '',
-  github: '',
-  linkedin: '',
+
+  email: 'manishkr906530@gmail.com',
+
+  github: 'https://github.com/KumarManish90',
+
+  linkedin: 'https://www.linkedin.com/in/manish-kumar-31bbb4286/',
 };
+
 
 export const projects: Project[] = [
   {
