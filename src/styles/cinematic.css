@@ -11,3 +11,122 @@
 @media(prefers-reduced-motion:reduce){.portrait-orbit,.energy-beams i,.map-pin.selected,.match-rings i{animation:none!important}.hero-grid,.cinematic-art{transform:none!important}.particle-field{display:none}.match-overlay{backdrop-filter:none!important}}
 .hero-aurora{inset:0}.hero-grid{inset:42% 0 0}
 html{overflow-x:clip}
+
+/* Maths Wallah - unique visual */
+
+.project-maths .maths-visual {
+  position: relative;
+  width: 100%;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 50% 45%, #4930a0 0%, transparent 55%),
+    linear-gradient(135deg, #10132d, #171a3c);
+}
+
+.maths-glow {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: #8065ff;
+  filter: blur(90px);
+}
+
+.maths-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.maths-equation {
+  position: absolute;
+  padding: 12px 16px;
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 12px;
+  background: rgba(255,255,255,.07);
+  color: #d9d2ff;
+  font-size: 17px;
+}
+
+.maths-equation-1 { top: 12%; left: 7%; }
+.maths-equation-2 { top: 17%; right: 7%; }
+.maths-equation-3 { bottom: 15%; left: 7%; }
+.maths-equation-4 { bottom: 15%; right: 7%; }
+
+.maths-main-card {
+  position: relative;
+  z-index: 2;
+  width: min(75%, 340px);
+  padding: 28px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 20px;
+  background: rgba(20, 22, 54, .9);
+  box-shadow: 0 20px 60px rgba(0,0,0,.3);
+  color: white;
+}
+
+.maths-label {
+  color: #b7a5ff;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.maths-symbol {
+  margin: 18px 0;
+  font-size: 76px;
+  font-weight: 800;
+  color: #a78bfa;
+}
+
+.maths-main-card h4 {
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.maths-main-card p {
+  color: #c5c2dc;
+  font-size: 13px;
+}
+
+.maths-progress {
+  height: 5px;
+  margin: 20px 0 12px;
+  border-radius: 10px;
+  background: #35345b;
+  overflow: hidden;
+}
+
+.maths-progress span {
+  display: block;
+  width: 75%;
+  height: 100%;
+  background: #a78bfa;
+}
+
+.maths-main-card small {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #b7a5ff;
+}
+
+@media (max-width: 600px) {
+  .project-maths .maths-visual {
+    min-height: 300px;
+  }
+
+  .maths-main-card {
+    width: 78%;
+    padding: 20px;
+  }
+
+  .maths-equation {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
