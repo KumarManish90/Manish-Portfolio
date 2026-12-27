@@ -1,0 +1,8 @@
+@media (max-width: 520px) {
+  .hero-glow {
+    width: 260px;
+    height: 260px;
+    left: auto;
+    right: 0;
+  }
+}

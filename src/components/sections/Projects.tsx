@@ -1,0 +1,2 @@
+import { projects } from '../../data/portfolio'; import { ProjectSection } from '../projects/ProjectSection'; import { SectionContainer } from '../layout/SectionContainer';
+export function Projects(){return <SectionContainer id="work" className="projects-section"><div className="section-heading"><p className="section-label">02 — Selected work</p><h2>Three ideas.<br/><em>One evolving journey.</em></h2></div><div className="projects-list">{projects.map(project=><ProjectSection key={project.id} project={project}/>)}</div></SectionContainer>}

@@ -1,0 +1,9 @@
+export type LinkValue = { label: string; href: string };
+export type Project = { id:string; index:string; title:string; kicker:string; summary:string; features:string[]; stack:string[]; link:string; theme:'solar'|'space'|'campus' };
+export const profile = { name:'Manish Kumar', role:'Full-Stack Developer', intro:'I build thoughtful digital products that connect real-world needs with reliable, human-centered technology.', photo:'/images/manish-kumar.jpg', resume:'/resume/manish-kumar-resume.pdf', email:'', github:'', linkedin:'' };
+export const projects: Project[] = [
+ {id:'solar-for-all',index:'01',title:'Solar For All',kicker:'Energy for everyone',summary:'A solar planning platform that turns location and energy needs into clear, actionable guidance.',features:['Solar cost and kilowatt estimation','CO₂ analysis','Solar panel recommendation','AI chatbot','Maintenance reminders'],stack:['React.js','Node.js','Express.js','MongoDB'],link:'',theme:'solar'},
+ {id:'roomrent',index:'02',title:'RoomRent',kicker:'Finding your space',summary:'A room rental website designed to make discovering and booking a property feel direct and considered.',features:['Authentication','Property listings','Search and filtering','Booking flow'],stack:['React.js','Node.js','Express.js','MongoDB'],link:'',theme:'space'},
+ {id:'campusmate',index:'03',title:'CampusMate',kicker:'A connected campus',summary:'A mobile-first campus social and matching platform for GGITS, GGCT and GGCE.',features:['Stories, events, clubs and matching','Real-time communication','Authentication and protected routes'],stack:['React','Vite','Tailwind CSS','Framer Motion','Node.js','Express.js','MongoDB','JWT','Socket.IO'],link:'',theme:'campus'}
+];
+export const skills = ['C++','Python','JavaScript','SQL','HTML','CSS','React','Vite','Tailwind CSS','Framer Motion','Node.js','Express.js','MongoDB','JWT','Socket.IO','Git','GitHub','VS Code','DSA','DBMS','Operating Systems','OOP','Computer Networks'];
